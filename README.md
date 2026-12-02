@@ -4,12 +4,12 @@
 
 Metode: **Forward Chaining** (penalaran maju berbasis aturan) dan **Certainty Factor** (nilai kepastian).
 
-| | |
+| Keterangan | Isi |
 |---|---|
 | **Nama** | Pandega Setiawan |
 | **NIM** | 241011400467 |
 | **Mata kuliah** | Kecerdasan Buatan |
-| **Domain** | eskinalyze.netlify.app |
+| **Domain** | Rekomendasi rutinitas skincare dan perawatan wajah |
 | **Demo online** | [eskinalyze.netlify.app](https://eskinalyze.netlify.app) |
 
 > **Disclaimer.** Eskinalyze bersifat edukatif dan hanya membantu memberi rekomendasi rutinitas awal. Hasilnya **bukan diagnosis medis** dan **bukan pengganti dokter kulit (dermatologis)**. Bila muncul bengkak, lepuh, nyeri hebat, nanah, atau kemerahan yang menyebar, hentikan produk yang dipakai dan segera konsultasikan ke dokter. Untuk flek atau tahi lalat yang berubah bentuk, warna, atau ukuran, periksakan ke dokter kulit.

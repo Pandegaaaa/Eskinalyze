@@ -1,0 +1,151 @@
+[
+  {
+    "id": "T01",
+    "description": "Gejala khas kulit berminyak: wajah mengilap dan pori besar",
+    "input": {
+      "G01": 1.0,
+      "G02": 0.8
+    },
+    "expect": {
+      "topCondition": "K01",
+      "topCf": 0.9718,
+      "firedCount": 5
+    }
+  },
+  {
+    "id": "T02",
+    "description": "Gejala khas kulit kering: kulit tertarik dan mengelupas",
+    "input": {
+      "G04": 1.0,
+      "G05": 0.8
+    },
+    "expect": {
+      "topCondition": "K02",
+      "topCf": 0.939,
+      "firedCount": 5
+    }
+  },
+  {
+    "id": "T03",
+    "description": "Gejala khas jerawat: komedo meradang bersama wajah mengilap",
+    "input": {
+      "G03": 1.0,
+      "G01": 0.6
+    },
+    "expect": {
+      "topCondition": "K03",
+      "topCf": 0.981,
+      "firedCount": 7
+    }
+  },
+  {
+    "id": "T04",
+    "description": "Gejala khas kulit sensitif: perih saat produk baru dan kemerahan",
+    "input": {
+      "G06": 1.0,
+      "G07": 0.8
+    },
+    "expect": {
+      "topCondition": "K04",
+      "topCf": 0.9512,
+      "firedCount": 5
+    }
+  },
+  {
+    "id": "T05",
+    "description": "Gejala khas flek gelap: bertambah setelah matahari dan warna tidak merata",
+    "input": {
+      "G08": 1.0,
+      "G09": 0.8
+    },
+    "expect": {
+      "topCondition": "K05",
+      "topCf": 0.9916,
+      "firedCount": 3
+    }
+  },
+  {
+    "id": "T06",
+    "description": "Gejala ambigu: hanya kulit mengelupas (mengarah ke K02, K04 kedua)",
+    "input": {
+      "G05": 1.0
+    },
+    "expect": {
+      "topCondition": "K02",
+      "topCf": 0.7225,
+      "secondCondition": "K04"
+    }
+  },
+  {
+    "id": "T07",
+    "description": "Tanpa gejala sama sekali (masukan kosong)",
+    "input": {},
+    "expect": {
+      "topCondition": null,
+      "firedCount": 0
+    }
+  },
+  {
+    "id": "T08",
+    "description": "Gejala dipilih dengan keyakinan 0.0 (Tidak tahu)",
+    "input": {
+      "G01": 0,
+      "G10": 0
+    },
+    "expect": {
+      "topCondition": null,
+      "firedCount": 0
+    }
+  },
+  {
+    "id": "T09",
+    "description": "Masukan tidak valid (gejala tidak dikenal, CF di luar rentang) bersama satu gejala valid",
+    "input": {
+      "G99": 1.0,
+      "G05": 5,
+      "G10": 1.0
+    },
+    "expect": {
+      "topCondition": "K05",
+      "topCf": 0.7,
+      "warnings": 2
+    }
+  },
+  {
+    "id": "T10",
+    "description": "Gejala bertentangan: wajah mengilap (G01) bersama kulit kencang dan tertarik (G04)",
+    "input": {
+      "G01": 1.0,
+      "G04": 1.0
+    },
+    "expect": {
+      "conflicts": 1
+    }
+  },
+  {
+    "id": "T11",
+    "description": "Gejala khas tanda penuaan: garis halus dan kulit kendur",
+    "input": {
+      "G11": 1.0,
+      "G12": 0.8
+    },
+    "expect": {
+      "topCondition": "K06",
+      "topCf": 0.9776,
+      "firedCount": 3
+    }
+  },
+  {
+    "id": "T12",
+    "description": "Gejala khas kulit kusam: tidak bercahaya dan tekstur kasar",
+    "input": {
+      "G13": 1.0,
+      "G14": 0.8
+    },
+    "expect": {
+      "topCondition": "K07",
+      "topCf": 0.9318,
+      "firedCount": 4
+    }
+  }
+]
